@@ -9,6 +9,8 @@
 - Built the hybrid mobile app with Apache Cordova
 - Implemented the UI and game logic in JavaScript and jQuery
 
-## Material
+## Screenshots
 
-_Screenshots, store links or a short demo go here._
+| Intro | Level map | Game modes |
+| --- | --- | --- |
+| ![Intro scene](screenshots/01_intro.jpg) | ![Level map](screenshots/02_level_map.jpg) | ![Game modes](screenshots/03_game_modes.jpg) |
