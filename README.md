@@ -14,5 +14,5 @@ This repository collects public material that supports my CV and applications.
 
 ## Contact
 
-- LinkedIn: _add link_
+- LinkedIn: [seyyedeh-fatemeh-kalati](https://www.linkedin.com/in/seyyedeh-fatemeh-kalati)
 - GitHub: [FatemehKalati](https://github.com/FatemehKalati)
